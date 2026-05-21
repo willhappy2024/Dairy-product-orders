@@ -1,0 +1,38 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Environment / secrets
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+
+# Logs
+*.log
+logs/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+dist/
+build/
+out/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Backup / database
+*.bak
+*.backup
+*.sql
+*.dump
